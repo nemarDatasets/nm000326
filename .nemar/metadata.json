@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study C)",
-  "description": "Study C of the bigP3BCI collection, which provides EEG recordings from 19 healthy participants using a 6x6 checkerboard P300 speller paradigm with error-related negativity (ERN) components. Data were recorded from 32 channels at 256 Hz with a g.USBamp amplifier, with target and non-target flash events annotated using HED. The dataset is a MOABB-derived BIDS version of the larger PhysioNet bigP3BCI resource, which aims to be an open, diverse and machine-learning-ready P300 BCI dataset.",
-  "methods_description": "EEG was recorded from 32 channels (standard 10-20 montage) using a g.USBamp (g.tec) at 256 Hz with 60 Hz line frequency. Participants performed a P300 speller task on a 6x6 checkerboard grid with online feedback in a laboratory setting, using a calibration-then-test design. Epochs span 0-1.0 s after stimulus, labeled Target or NonTarget.",
+  "description": "Study C of the bigP3BCI collection, a large open P300-based brain-computer interface dataset. It contains 32-channel EEG recorded at 256 Hz from 19 healthy participants using a 6x6 checkerboard speller paradigm with error-related negativity (ERN). The data are organized in BIDS with HED event annotations (Target vs. NonTarget flashes) to support machine learning and benchmarking of P300 speller decoding.",
+  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) from 32 channels positioned according to the standard 10-20 montage, sampled at 256 Hz, in a laboratory setting with online feedback. Participants performed a P300 speller task with a 6x6 checkerboard paradigm, and epochs of 0-1.0 s were labeled as Target or NonTarget. Each participant completed one session, with a calibration-then-test design.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,10 @@
       "term": "P300"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "speller"
@@ -81,8 +84,9 @@
     ".json",
     ".md",
     ".tsv",
+    ".txt",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "145b9345a4e6a523f0a51cfa81466e5e5ebfefc54ad35bf9fa5ef2d128492694"
+  "source_hash": "aa56d0466e7d4240aa7f799c76b6b985ac916859b0748400b387cceb84829985"
 }
