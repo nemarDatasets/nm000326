@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mainsah et al. 2025 — bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset (Study C)",
-  "description": "Study C of the bigP3BCI collection, a large open P300-based brain-computer interface dataset. It contains 32-channel EEG recorded at 256 Hz from 19 healthy participants using a 6x6 checkerboard speller paradigm with error-related negativity (ERN). The data are organized in BIDS with HED event annotations (Target vs. NonTarget flashes) to support machine learning and benchmarking of P300 speller decoding.",
-  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) from 32 channels positioned according to the standard 10-20 montage, sampled at 256 Hz, in a laboratory setting with online feedback. Participants performed a P300 speller task with a 6x6 checkerboard paradigm, and epochs of 0-1.0 s were labeled as Target or NonTarget. Each participant completed one session, with a calibration-then-test design.",
+  "description": "This dataset is Study C of bigP3BCI, a large open collection of P300-based brain-computer interface EEG recordings. It contains 32-channel EEG from 19 healthy participants using a 6x6 checkerboard speller paradigm with error-related negativity (ERN), with target and non-target flash events. Data were recorded at 256 Hz and are formatted in BIDS with HED annotations for machine learning use.",
+  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier from 32 channels at 256 Hz using a standard 10-20 montage, in a laboratory setting with online feedback. Participants completed a calibration phase followed by a test phase of a visual P300 speller, with target and non-target stimuli.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "event-related potentials"
     },
     {
-      "term": "error-related negativity"
+      "term": "visual perception"
     }
   ],
   "related_identifiers": [
@@ -76,17 +76,19 @@
     "eeg"
   ],
   "sizes": [
-    "4.11 GB (683 files)"
+    "5.72 GB (1649 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "aa56d0466e7d4240aa7f799c76b6b985ac916859b0748400b387cceb84829985"
+  "source_hash": "29ab5c8db9ad899a23412f555bc06eff211c2632bdfebc5082fdd5a53884fa6a"
 }
